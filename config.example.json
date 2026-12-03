@@ -1,0 +1,40 @@
+{
+  "group_name": "Tùng lavie - HNH",
+  "worker_name": "Tên nick thợ chở nước trên Zalo",
+  "payer_name": "Anh Nam",
+  "output_dir": "",
+  "output_filename": "Bao_Cao_Nuoc_Tung_Lavie.xlsx",
+  "gemini_api_key": "",
+  "gemini_model": "gemini-flash-lite-latest",
+  "prices": {
+    "Bình Lavie": 60000,
+    "Bình Viva": 63000,
+    "Bình nước rẻ": 20000
+  },
+  "buildings": [
+    {
+      "name": "14/19 Tô Ngọc Vân",
+      "aliases": ["14/19", "tô ngọc vân", "to ngoc van", "tnv"]
+    },
+    {
+      "name": "2B/25 Tây Hồ",
+      "aliases": ["2b/25", "2b 25", "tây hồ", "tay ho", "2b"]
+    },
+    {
+      "name": "680 Từ Hoa",
+      "aliases": ["680", "từ hoa", "tu hoa"]
+    },
+    {
+      "name": "157 Nhật Chiêu",
+      "aliases": ["157", "nhật chiêu", "nhat chieu"]
+    },
+    {
+      "name": "2E 32/12 Tô Ngọc Vân",
+      "aliases": ["2e", "32/12", "12/32"]
+    },
+    {
+      "name": "128 Vũ Miên",
+      "aliases": ["128", "vũ miên", "vu mien"]
+    }
+  ]
+}
